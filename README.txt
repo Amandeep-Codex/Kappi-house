@@ -1,0 +1,1 @@
+Local testing only. With Node.js 24 or newer, run node server.mjs from this directory. Open http://127.0.0.1:8147/login and choose Create account. Accounts are stored in customers.sqlite. Sessions expire after eight hours or on server restart. Carts stay in the browser.
